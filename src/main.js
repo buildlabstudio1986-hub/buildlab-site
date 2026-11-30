@@ -3,9 +3,9 @@ document.getElementById('year').textContent = new Date().getFullYear();
 const lines = [
   '$ git push -u origin main',
   '✓ Pushed to GitHub',
-  '$ vercel deploy',
+  '$ npm run build',
   '✓ Build completed',
-  '✓ Live on the internet',
+  '✓ Live on GitHub Pages',
 ];
 const el = document.getElementById('typed');
 let i = 0, j = 0;
